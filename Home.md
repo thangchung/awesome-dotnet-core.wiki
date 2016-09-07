@@ -8,6 +8,8 @@
 * [Dotnet Developer Projects](https://github.com/Microsoft/dotnet/blob/master/dotnet-developer-projects.md)
 
 ### Review those projects
+* [npoi](https://github.com/tonyqus/npoi) - This project is the .NET version of POI Java project. With NPOI, you can read/write Office 2003/2007 files very easily. And the wrapper at [here](https://gist.github.com/johnnyreilly/2341776).
+* [wkhtmltopdf](https://github.com/codaxy/wkhtmltopdf) - C# wrapper around excellent wkhtmltopdf console utility.
 * [SteelToeOSS](https://github.com/SteelToeOSS)
 * [spring-cloud-dotnet-caching](https://github.com/pivotal-cf/spring-cloud-dotnet-caching)
 * [spring-cloud-dotnet-discovery](https://github.com/pivotal-cf/spring-cloud-dotnet-discovery)
