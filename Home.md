@@ -2,6 +2,7 @@
 ### Articles
 
 ### Projects
+* [Nuget must have](http://nugetmusthaves.com)
 * [.NET Awesome](https://github.com/quozd/awesome-dotnet)
 * [awesome-c-sharp](https://github.com/uhub/awesome-c-sharp)
 * [Awesome .NET](https://dotnet.libhunt.com)
