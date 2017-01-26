@@ -10,6 +10,7 @@
 * [Dotnet Developer Projects](https://github.com/Microsoft/dotnet/blob/master/dotnet-developer-projects.md)
 
 ### Review those projects
+* [DotNetCore.WindowsService](https://github.com/PeterKottas/DotNetCore.WindowsService)
 * [Ramda.NET](https://github.com/sagifogel/Ramda.NET)
 * [npoi](https://github.com/tonyqus/npoi) - This project is the .NET version of POI Java project. With NPOI, you can read/write Office 2003/2007 files very easily. 
 * [wkhtmltopdf](https://github.com/codaxy/wkhtmltopdf) - C# wrapper around excellent wkhtmltopdf console utility. And the wrapper at [here](https://gist.github.com/johnnyreilly/2341776).
