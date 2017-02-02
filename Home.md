@@ -14,6 +14,7 @@
 * [Ramda.NET](https://github.com/sagifogel/Ramda.NET)
 * [Disruptor-net](https://github.com/disruptor-net/Disruptor-net)
 * [CatFactory](https://github.com/hherzl/CatFactory) - Based on the database schema to generate the models. 
+* [SpotifyAPI-NET](https://github.com/JohnnyCrazy/SpotifyAPI-NET/tree/core-3)
 * [npoi](https://github.com/tonyqus/npoi) - This project is the .NET version of POI Java project. With NPOI, you can read/write Office 2003/2007 files very easily. 
 * [wkhtmltopdf](https://github.com/codaxy/wkhtmltopdf) - C# wrapper around excellent wkhtmltopdf console utility. And the wrapper at [here](https://gist.github.com/johnnyreilly/2341776).
 * [SteelToeOSS](https://github.com/SteelToeOSS)
