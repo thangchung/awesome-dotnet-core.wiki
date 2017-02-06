@@ -12,6 +12,7 @@
 ### Review those projects
 * [DotNetCore.WindowsService](https://github.com/PeterKottas/DotNetCore.WindowsService)
 * [Ramda.NET](https://github.com/sagifogel/Ramda.NET)
+* [dotnet-arm](https://github.com/stevedesmond-ca/dotnet-arm)
 * [Disruptor-net](https://github.com/disruptor-net/Disruptor-net)
 * [CatFactory](https://github.com/hherzl/CatFactory) - Based on the database schema to generate the models. 
 * [SpotifyAPI-NET](https://github.com/JohnnyCrazy/SpotifyAPI-NET/tree/core-3)
