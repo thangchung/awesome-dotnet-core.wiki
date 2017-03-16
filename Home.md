@@ -9,6 +9,9 @@
 * [Awesome .NET](https://dotnet.libhunt.com)
 * [Dotnet Developer Projects](https://github.com/Microsoft/dotnet/blob/master/dotnet-developer-projects.md)
 
+## Game area :)
+* [CrazyCore](https://channel9.msdn.com/Shows/On-NET/Eric-Mellino-CrazyCore)
+
 ### Review those projects
 * [DotNetCore.WindowsService](https://github.com/PeterKottas/DotNetCore.WindowsService)
 * [Ramda.NET](https://github.com/sagifogel/Ramda.NET)
