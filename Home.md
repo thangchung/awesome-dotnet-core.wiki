@@ -15,6 +15,7 @@
 * [CrazyCore](https://channel9.msdn.com/Shows/On-NET/Eric-Mellino-CrazyCore)
 
 ### Review those projects
+* https://github.com/Giannoudis/TimePeriodLibrary
 * [DotNetCore.WindowsService](https://github.com/PeterKottas/DotNetCore.WindowsService)
 * [Ramda.NET](https://github.com/sagifogel/Ramda.NET)
 * [dotnet-arm](https://github.com/stevedesmond-ca/dotnet-arm)
