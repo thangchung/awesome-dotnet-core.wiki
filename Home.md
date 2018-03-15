@@ -15,6 +15,7 @@
 * [CrazyCore](https://channel9.msdn.com/Shows/On-NET/Eric-Mellino-CrazyCore)
 
 ### Review those projects
+* https://github.com/Arragro/ArragroCMS
 * https://github.com/EthSharp/ethsharp-compiler
 * https://github.com/Giannoudis/TimePeriodLibrary
 * [DotNetCore.WindowsService](https://github.com/PeterKottas/DotNetCore.WindowsService)
